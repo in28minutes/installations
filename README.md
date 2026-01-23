@@ -3,7 +3,6 @@
 # Java
 
 > Use Latest Java Version
-- [Overview](https://youtu.be/s2ocHowinvQ)
 - [Windows](https://youtu.be/IvTcuL_yjVo)
 - [Mac](https://youtu.be/yYor_Jr2m2o)
 - [Linux](https://youtu.be/a32dsHZr1vI)
